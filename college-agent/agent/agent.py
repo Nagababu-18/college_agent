@@ -89,5 +89,5 @@ class CollegeAgent:
         try:
             text = self.llm.generate(system, prompt)
         except Exception as exc:
-            text = f"The AI service is not responding right now ({type(exc).__name__}). Here is what I found:\n\n" + context[0]
+                        text = f"The AI service is not responding right now: {str(exc)[:400]}\n\nHere is what I found:\n\n" + context[0]
         return {"answer": text, "plan": plan, "sources": sources}
