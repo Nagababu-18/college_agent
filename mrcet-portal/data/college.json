@@ -1,0 +1,2307 @@
+{
+ "_note": "DEMO DATA ONLY. All students, marks, fees and staff accounts are fictional. Real college facts are in okf/.",
+ "college": "Malla Reddy College of Engineering & Technology (MRCET), Autonomous",
+ "academic_year": "2026-27",
+ "periods": [
+  "09:30-10:20",
+  "10:20-11:10",
+  "11:20-12:10",
+  "12:10-13:00",
+  "13:40-14:30",
+  "14:30-15:20"
+ ],
+ "sections": {
+  "CSE-III-A": {
+   "program": "B.Tech",
+   "branch": "CSE",
+   "year": "III Year · Sem I",
+   "room": "Room A-304",
+   "subjects": [
+    {
+     "name": "DBMS",
+     "faculty": "F01"
+    },
+    {
+     "name": "Data Mining",
+     "faculty": "F01"
+    },
+    {
+     "name": "Compiler Design",
+     "faculty": "F02"
+    },
+    {
+     "name": "Computer Networks",
+     "faculty": "F02"
+    },
+    {
+     "name": "Software Engineering",
+     "faculty": "F03"
+    }
+   ],
+   "timetable": {
+    "Mon": [
+     "DBMS",
+     "Data Mining",
+     "Compiler Design",
+     "Computer Networks",
+     "Software Engineering",
+     "DBMS Lab"
+    ],
+    "Tue": [
+     "Compiler Design",
+     "Computer Networks",
+     "Software Engineering",
+     "DBMS",
+     "DBMS Lab",
+     "Compiler Design"
+    ],
+    "Wed": [
+     "Software Engineering",
+     "DBMS",
+     "Data Mining",
+     "Compiler Design",
+     "Computer Networks",
+     "Software Engineering"
+    ],
+    "Thu": [
+     "Data Mining",
+     "Compiler Design",
+     "Computer Networks",
+     "Software Engineering",
+     "DBMS",
+     "Data Mining"
+    ],
+    "Fri": [
+     "Computer Networks",
+     "Software Engineering",
+     "DBMS",
+     "Data Mining",
+     "Compiler Design",
+     "Computer Networks"
+    ],
+    "Sat": [
+     "DBMS",
+     "Data Mining",
+     "Compiler Design",
+     "Computer Networks",
+     "CRT / Clubs",
+     "CRT / Clubs"
+    ]
+   }
+  },
+  "CSE-III-B": {
+   "program": "B.Tech",
+   "branch": "CSE",
+   "year": "III Year · Sem I",
+   "room": "Room A-305",
+   "subjects": [
+    {
+     "name": "DBMS",
+     "faculty": "F01"
+    },
+    {
+     "name": "Data Mining",
+     "faculty": "F01"
+    },
+    {
+     "name": "Compiler Design",
+     "faculty": "F02"
+    },
+    {
+     "name": "Computer Networks",
+     "faculty": "F02"
+    },
+    {
+     "name": "Software Engineering",
+     "faculty": "F03"
+    }
+   ],
+   "timetable": {
+    "Mon": [
+     "DBMS",
+     "Data Mining",
+     "Compiler Design",
+     "Computer Networks",
+     "Software Engineering",
+     "CN Lab"
+    ],
+    "Tue": [
+     "Compiler Design",
+     "Computer Networks",
+     "Software Engineering",
+     "DBMS",
+     "CN Lab",
+     "Compiler Design"
+    ],
+    "Wed": [
+     "Software Engineering",
+     "DBMS",
+     "Data Mining",
+     "Compiler Design",
+     "Computer Networks",
+     "Software Engineering"
+    ],
+    "Thu": [
+     "Data Mining",
+     "Compiler Design",
+     "Computer Networks",
+     "Software Engineering",
+     "DBMS",
+     "Data Mining"
+    ],
+    "Fri": [
+     "Computer Networks",
+     "Software Engineering",
+     "DBMS",
+     "Data Mining",
+     "Compiler Design",
+     "Computer Networks"
+    ],
+    "Sat": [
+     "DBMS",
+     "Data Mining",
+     "Compiler Design",
+     "Computer Networks",
+     "CRT / Clubs",
+     "CRT / Clubs"
+    ]
+   }
+  },
+  "AIML-III-A": {
+   "program": "B.Tech",
+   "branch": "CSE (AI&ML)",
+   "year": "III Year · Sem I",
+   "room": "Room B-210",
+   "subjects": [
+    {
+     "name": "Machine Learning",
+     "faculty": "F03"
+    },
+    {
+     "name": "Deep Learning",
+     "faculty": "F03"
+    },
+    {
+     "name": "DBMS",
+     "faculty": "F01"
+    },
+    {
+     "name": "Natural Language Processing",
+     "faculty": "F06"
+    },
+    {
+     "name": "Computer Networks",
+     "faculty": "F02"
+    }
+   ],
+   "timetable": {
+    "Mon": [
+     "Machine Learning",
+     "Deep Learning",
+     "DBMS",
+     "Natural Language Processing",
+     "Computer Networks",
+     "ML Lab"
+    ],
+    "Tue": [
+     "DBMS",
+     "Natural Language Processing",
+     "Computer Networks",
+     "Machine Learning",
+     "ML Lab",
+     "DBMS"
+    ],
+    "Wed": [
+     "Computer Networks",
+     "Machine Learning",
+     "Deep Learning",
+     "DBMS",
+     "Natural Language Processing",
+     "Computer Networks"
+    ],
+    "Thu": [
+     "Deep Learning",
+     "DBMS",
+     "Natural Language Processing",
+     "Computer Networks",
+     "Machine Learning",
+     "Deep Learning"
+    ],
+    "Fri": [
+     "Natural Language Processing",
+     "Computer Networks",
+     "Machine Learning",
+     "Deep Learning",
+     "DBMS",
+     "Natural Language Processing"
+    ],
+    "Sat": [
+     "Machine Learning",
+     "Deep Learning",
+     "DBMS",
+     "Natural Language Processing",
+     "CRT / Clubs",
+     "CRT / Clubs"
+    ]
+   }
+  },
+  "ECE-III-A": {
+   "program": "B.Tech",
+   "branch": "ECE",
+   "year": "III Year · Sem I",
+   "room": "Room C-108",
+   "subjects": [
+    {
+     "name": "VLSI Design",
+     "faculty": "F04"
+    },
+    {
+     "name": "Digital Signal Processing",
+     "faculty": "F04"
+    },
+    {
+     "name": "Microprocessors",
+     "faculty": "F07"
+    },
+    {
+     "name": "Antennas & Wave Propagation",
+     "faculty": "F07"
+    },
+    {
+     "name": "Control Systems",
+     "faculty": "F04"
+    }
+   ],
+   "timetable": {
+    "Mon": [
+     "VLSI Design",
+     "Digital Signal Processing",
+     "Microprocessors",
+     "Antennas & Wave Propagation",
+     "Control Systems",
+     "VLSI Lab"
+    ],
+    "Tue": [
+     "Microprocessors",
+     "Antennas & Wave Propagation",
+     "Control Systems",
+     "VLSI Design",
+     "VLSI Lab",
+     "Microprocessors"
+    ],
+    "Wed": [
+     "Control Systems",
+     "VLSI Design",
+     "Digital Signal Processing",
+     "Microprocessors",
+     "Antennas & Wave Propagation",
+     "Control Systems"
+    ],
+    "Thu": [
+     "Digital Signal Processing",
+     "Microprocessors",
+     "Antennas & Wave Propagation",
+     "Control Systems",
+     "VLSI Design",
+     "Digital Signal Processing"
+    ],
+    "Fri": [
+     "Antennas & Wave Propagation",
+     "Control Systems",
+     "VLSI Design",
+     "Digital Signal Processing",
+     "Microprocessors",
+     "Antennas & Wave Propagation"
+    ],
+    "Sat": [
+     "VLSI Design",
+     "Digital Signal Processing",
+     "Microprocessors",
+     "Antennas & Wave Propagation",
+     "CRT / Clubs",
+     "CRT / Clubs"
+    ]
+   }
+  },
+  "MTECH-CSE-I": {
+   "program": "M.Tech",
+   "branch": "CSE",
+   "year": "I Year · Sem I",
+   "room": "PG Block 2",
+   "subjects": [
+    {
+     "name": "Advanced Algorithms",
+     "faculty": "F05"
+    },
+    {
+     "name": "Machine Learning",
+     "faculty": "F05"
+    },
+    {
+     "name": "Cloud Computing",
+     "faculty": "F06"
+    },
+    {
+     "name": "Research Methodology",
+     "faculty": "F05"
+    }
+   ],
+   "timetable": {
+    "Mon": [
+     "Advanced Algorithms",
+     "Machine Learning",
+     "Cloud Computing",
+     "Research Methodology",
+     "Advanced Algorithms",
+     "Research Seminar"
+    ],
+    "Tue": [
+     "Cloud Computing",
+     "Research Methodology",
+     "Advanced Algorithms",
+     "Machine Learning",
+     "Research Seminar",
+     "Research Methodology"
+    ],
+    "Wed": [
+     "Advanced Algorithms",
+     "Machine Learning",
+     "Cloud Computing",
+     "Research Methodology",
+     "Advanced Algorithms",
+     "Machine Learning"
+    ],
+    "Thu": [
+     "Cloud Computing",
+     "Research Methodology",
+     "Advanced Algorithms",
+     "Machine Learning",
+     "Cloud Computing",
+     "Research Methodology"
+    ],
+    "Fri": [
+     "Advanced Algorithms",
+     "Machine Learning",
+     "Cloud Computing",
+     "Research Methodology",
+     "Advanced Algorithms",
+     "Machine Learning"
+    ],
+    "Sat": [
+     "Cloud Computing",
+     "Research Methodology",
+     "Advanced Algorithms",
+     "Machine Learning",
+     "CRT / Clubs",
+     "CRT / Clubs"
+    ]
+   }
+  }
+ },
+ "faculty": [
+  {
+   "id": "F01",
+   "name": "Dr. K. Srinivas",
+   "designation": "Associate Professor",
+   "dept": "CSE",
+   "email": "f01.demo@mrcet.example",
+   "sections": [
+    "AIML-III-A",
+    "CSE-III-A",
+    "CSE-III-B"
+   ],
+   "subjects": [
+    "DBMS",
+    "Data Mining"
+   ]
+  },
+  {
+   "id": "F02",
+   "name": "Mrs. P. Lavanya",
+   "designation": "Assistant Professor",
+   "dept": "CSE",
+   "email": "f02.demo@mrcet.example",
+   "sections": [
+    "AIML-III-A",
+    "CSE-III-A",
+    "CSE-III-B"
+   ],
+   "subjects": [
+    "Compiler Design",
+    "Computer Networks"
+   ]
+  },
+  {
+   "id": "F03",
+   "name": "Mr. R. Vamshi Krishna",
+   "designation": "Assistant Professor",
+   "dept": "CSE (AI&ML)",
+   "email": "f03.demo@mrcet.example",
+   "sections": [
+    "AIML-III-A",
+    "CSE-III-A",
+    "CSE-III-B"
+   ],
+   "subjects": [
+    "Deep Learning",
+    "Machine Learning",
+    "Software Engineering"
+   ]
+  },
+  {
+   "id": "F04",
+   "name": "Dr. S. Anitha",
+   "designation": "Professor",
+   "dept": "ECE",
+   "email": "f04.demo@mrcet.example",
+   "sections": [
+    "ECE-III-A"
+   ],
+   "subjects": [
+    "Control Systems",
+    "Digital Signal Processing",
+    "VLSI Design"
+   ]
+  },
+  {
+   "id": "F05",
+   "name": "Dr. M. Ravi Kumar",
+   "designation": "Professor",
+   "dept": "CSE",
+   "email": "f05.demo@mrcet.example",
+   "sections": [
+    "MTECH-CSE-I"
+   ],
+   "subjects": [
+    "Advanced Algorithms",
+    "Machine Learning",
+    "Research Methodology"
+   ]
+  },
+  {
+   "id": "F06",
+   "name": "Ms. T. Harika",
+   "designation": "Assistant Professor",
+   "dept": "CSE (AI&ML)",
+   "email": "f06.demo@mrcet.example",
+   "sections": [
+    "AIML-III-A",
+    "MTECH-CSE-I"
+   ],
+   "subjects": [
+    "Cloud Computing",
+    "Natural Language Processing"
+   ]
+  },
+  {
+   "id": "F07",
+   "name": "Mr. B. Naveen",
+   "designation": "Assistant Professor",
+   "dept": "ECE",
+   "email": "f07.demo@mrcet.example",
+   "sections": [
+    "ECE-III-A"
+   ],
+   "subjects": [
+    "Antennas & Wave Propagation",
+    "Microprocessors"
+   ]
+  }
+ ],
+ "students": [
+  {
+   "roll_no": "MR23CSE001",
+   "name": "Anjali Reddy",
+   "gender": "F",
+   "program": "B.Tech",
+   "branch": "CSE",
+   "section": "CSE-III-A",
+   "year": "III Year · Sem I",
+   "classroom": "Room A-304",
+   "regulation": "R22",
+   "stay": "Hostel",
+   "hometown": "Kompally",
+   "mentor": "F01",
+   "phone": "+91 9XXXX XXXXX",
+   "email": "mr23cse001@student.mrcet.example",
+   "attendance": {
+    "DBMS": {
+     "held": 39,
+     "attended": 34,
+     "percent": 87,
+     "faculty": "F01"
+    },
+    "Data Mining": {
+     "held": 41,
+     "attended": 40,
+     "percent": 98,
+     "faculty": "F01"
+    },
+    "Compiler Design": {
+     "held": 45,
+     "attended": 42,
+     "percent": 93,
+     "faculty": "F02"
+    },
+    "Computer Networks": {
+     "held": 39,
+     "attended": 36,
+     "percent": 92,
+     "faculty": "F02"
+    },
+    "Software Engineering": {
+     "held": 45,
+     "attended": 41,
+     "percent": 91,
+     "faculty": "F03"
+    }
+   },
+   "marks": {
+    "DBMS": {
+     "mid1": 30,
+     "mid2": 22,
+     "assignment": 7,
+     "internal_total": 33
+    },
+    "Data Mining": {
+     "mid1": 24,
+     "mid2": 23,
+     "assignment": 10,
+     "internal_total": 34
+    },
+    "Compiler Design": {
+     "mid1": 23,
+     "mid2": 27,
+     "assignment": 10,
+     "internal_total": 35
+    },
+    "Computer Networks": {
+     "mid1": 28,
+     "mid2": 30,
+     "assignment": 9,
+     "internal_total": 38
+    },
+    "Software Engineering": {
+     "mid1": 25,
+     "mid2": 27,
+     "assignment": 10,
+     "internal_total": 36
+    }
+   },
+   "results": [
+    {
+     "semester": 1,
+     "sgpa": 9.47,
+     "backlogs": 0
+    },
+    {
+     "semester": 2,
+     "sgpa": 8.63,
+     "backlogs": 0
+    },
+    {
+     "semester": 3,
+     "sgpa": 9.32,
+     "backlogs": 0
+    },
+    {
+     "semester": 4,
+     "sgpa": 8.9,
+     "backlogs": 0
+    }
+   ],
+   "cgpa": 9.08,
+   "fee": {
+    "academic_year": "2026-27",
+    "items": [
+     {
+      "head": "Tuition fee",
+      "amount": 99800
+     },
+     {
+      "head": "Hostel & mess",
+      "amount": 85000
+     }
+    ],
+    "total": 184800,
+    "paid": 129400,
+    "due": 55400,
+    "due_date": "2027-01-10",
+    "payments": [
+     {
+      "date": "2026-07-08",
+      "amount": 77600,
+      "mode": "Net banking",
+      "receipt": "MRCET/26/00101"
+     },
+     {
+      "date": "2026-09-15",
+      "amount": 51800,
+      "mode": "UPI",
+      "receipt": "MRCET/26/00102"
+     }
+    ],
+    "scholarship": null
+   },
+   "library": [
+    {
+     "title": "Computer Networks (Tanenbaum)",
+     "issued": "2026-11-20",
+     "due": "2026-12-20",
+     "fine": 0
+    }
+   ],
+   "parent": {
+    "id": "PMR23CSE001",
+    "name": "Mr./Mrs. Reddy (parent)",
+    "relation": "Parent"
+   }
+  },
+  {
+   "roll_no": "MR23CSE002",
+   "name": "Kiran Kumar",
+   "gender": "M",
+   "program": "B.Tech",
+   "branch": "CSE",
+   "section": "CSE-III-A",
+   "year": "III Year · Sem I",
+   "classroom": "Room A-304",
+   "regulation": "R22",
+   "stay": "Day scholar",
+   "hometown": "Bowenpally",
+   "mentor": "F01",
+   "phone": "+91 9XXXX XXXXX",
+   "email": "mr23cse002@student.mrcet.example",
+   "attendance": {
+    "DBMS": {
+     "held": 42,
+     "attended": 26,
+     "percent": 62,
+     "faculty": "F01"
+    },
+    "Data Mining": {
+     "held": 38,
+     "attended": 28,
+     "percent": 74,
+     "faculty": "F01"
+    },
+    "Compiler Design": {
+     "held": 46,
+     "attended": 32,
+     "percent": 70,
+     "faculty": "F02"
+    },
+    "Computer Networks": {
+     "held": 45,
+     "attended": 30,
+     "percent": 67,
+     "faculty": "F02"
+    },
+    "Software Engineering": {
+     "held": 45,
+     "attended": 28,
+     "percent": 62,
+     "faculty": "F03"
+    }
+   },
+   "marks": {
+    "DBMS": {
+     "mid1": 22,
+     "mid2": 19,
+     "assignment": 6,
+     "internal_total": 26
+    },
+    "Data Mining": {
+     "mid1": 18,
+     "mid2": 19,
+     "assignment": 7,
+     "internal_total": 25
+    },
+    "Compiler Design": {
+     "mid1": 20,
+     "mid2": 15,
+     "assignment": 7,
+     "internal_total": 25
+    },
+    "Computer Networks": {
+     "mid1": 23,
+     "mid2": 23,
+     "assignment": 6,
+     "internal_total": 29
+    },
+    "Software Engineering": {
+     "mid1": 20,
+     "mid2": 16,
+     "assignment": 6,
+     "internal_total": 24
+    }
+   },
+   "results": [
+    {
+     "semester": 1,
+     "sgpa": 7.17,
+     "backlogs": 0
+    },
+    {
+     "semester": 2,
+     "sgpa": 5.98,
+     "backlogs": 1
+    },
+    {
+     "semester": 3,
+     "sgpa": 6.28,
+     "backlogs": 1
+    },
+    {
+     "semester": 4,
+     "sgpa": 6.72,
+     "backlogs": 0
+    }
+   ],
+   "cgpa": 6.54,
+   "fee": {
+    "academic_year": "2026-27",
+    "items": [
+     {
+      "head": "Tuition fee",
+      "amount": 99800
+     },
+     {
+      "head": "Transport",
+      "amount": 18000
+     }
+    ],
+    "total": 117800,
+    "paid": 70700,
+    "due": 47100,
+    "due_date": "2027-01-10",
+    "payments": [
+     {
+      "date": "2026-07-08",
+      "amount": 42400,
+      "mode": "Net banking",
+      "receipt": "MRCET/26/00201"
+     },
+     {
+      "date": "2026-09-15",
+      "amount": 28300,
+      "mode": "Net banking",
+      "receipt": "MRCET/26/00202"
+     }
+    ],
+    "scholarship": null
+   },
+   "library": [],
+   "parent": {
+    "id": "PMR23CSE002",
+    "name": "Mr./Mrs. Kumar (parent)",
+    "relation": "Parent"
+   }
+  },
+  {
+   "roll_no": "MR23CSE003",
+   "name": "Sai Teja",
+   "gender": "M",
+   "program": "B.Tech",
+   "branch": "CSE",
+   "section": "CSE-III-A",
+   "year": "III Year · Sem I",
+   "classroom": "Room A-304",
+   "regulation": "R22",
+   "stay": "Day scholar",
+   "hometown": "Medchal",
+   "mentor": "F01",
+   "phone": "+91 9XXXX XXXXX",
+   "email": "mr23cse003@student.mrcet.example",
+   "attendance": {
+    "DBMS": {
+     "held": 41,
+     "attended": 26,
+     "percent": 63,
+     "faculty": "F01"
+    },
+    "Data Mining": {
+     "held": 46,
+     "attended": 29,
+     "percent": 63,
+     "faculty": "F01"
+    },
+    "Compiler Design": {
+     "held": 46,
+     "attended": 28,
+     "percent": 61,
+     "faculty": "F02"
+    },
+    "Computer Networks": {
+     "held": 42,
+     "attended": 28,
+     "percent": 67,
+     "faculty": "F02"
+    },
+    "Software Engineering": {
+     "held": 46,
+     "attended": 31,
+     "percent": 67,
+     "faculty": "F03"
+    }
+   },
+   "marks": {
+    "DBMS": {
+     "mid1": 17,
+     "mid2": 17,
+     "assignment": 5,
+     "internal_total": 22
+    },
+    "Data Mining": {
+     "mid1": 21,
+     "mid2": 22,
+     "assignment": 6,
+     "internal_total": 28
+    },
+    "Compiler Design": {
+     "mid1": 13,
+     "mid2": 17,
+     "assignment": 6,
+     "internal_total": 21
+    },
+    "Computer Networks": {
+     "mid1": 18,
+     "mid2": 24,
+     "assignment": 5,
+     "internal_total": 26
+    },
+    "Software Engineering": {
+     "mid1": 17,
+     "mid2": 20,
+     "assignment": 8,
+     "internal_total": 26
+    }
+   },
+   "results": [
+    {
+     "semester": 1,
+     "sgpa": 5.52,
+     "backlogs": 1
+    },
+    {
+     "semester": 2,
+     "sgpa": 6.22,
+     "backlogs": 1
+    },
+    {
+     "semester": 3,
+     "sgpa": 5.73,
+     "backlogs": 1
+    },
+    {
+     "semester": 4,
+     "sgpa": 6.11,
+     "backlogs": 1
+    }
+   ],
+   "cgpa": 5.89,
+   "fee": {
+    "academic_year": "2026-27",
+    "items": [
+     {
+      "head": "Tuition fee",
+      "amount": 99800
+     },
+     {
+      "head": "Transport",
+      "amount": 18000
+     }
+    ],
+    "total": 117800,
+    "paid": 47100,
+    "due": 70700,
+    "due_date": "2027-01-10",
+    "payments": [
+     {
+      "date": "2026-07-08",
+      "amount": 28300,
+      "mode": "UPI",
+      "receipt": "MRCET/26/00301"
+     },
+     {
+      "date": "2026-09-15",
+      "amount": 18800,
+      "mode": "Net banking",
+      "receipt": "MRCET/26/00302"
+     }
+    ],
+    "scholarship": "Telangana ePASS applied"
+   },
+   "library": [
+    {
+     "title": "Database System Concepts",
+     "issued": "2026-11-20",
+     "due": "2026-12-20",
+     "fine": 0
+    }
+   ],
+   "parent": {
+    "id": "PMR23CSE003",
+    "name": "Mr./Mrs. Teja (parent)",
+    "relation": "Parent"
+   }
+  },
+  {
+   "roll_no": "MR23CSE004",
+   "name": "Divya Sri",
+   "gender": "F",
+   "program": "B.Tech",
+   "branch": "CSE",
+   "section": "CSE-III-A",
+   "year": "III Year · Sem I",
+   "classroom": "Room A-304",
+   "regulation": "R22",
+   "stay": "Day scholar",
+   "hometown": "Secunderabad",
+   "mentor": "F01",
+   "phone": "+91 9XXXX XXXXX",
+   "email": "mr23cse004@student.mrcet.example",
+   "attendance": {
+    "DBMS": {
+     "held": 45,
+     "attended": 38,
+     "percent": 84,
+     "faculty": "F01"
+    },
+    "Data Mining": {
+     "held": 40,
+     "attended": 39,
+     "percent": 98,
+     "faculty": "F01"
+    },
+    "Compiler Design": {
+     "held": 42,
+     "attended": 39,
+     "percent": 93,
+     "faculty": "F02"
+    },
+    "Computer Networks": {
+     "held": 40,
+     "attended": 35,
+     "percent": 88,
+     "faculty": "F02"
+    },
+    "Software Engineering": {
+     "held": 39,
+     "attended": 33,
+     "percent": 85,
+     "faculty": "F03"
+    }
+   },
+   "marks": {
+    "DBMS": {
+     "mid1": 20,
+     "mid2": 21,
+     "assignment": 8,
+     "internal_total": 28
+    },
+    "Data Mining": {
+     "mid1": 23,
+     "mid2": 24,
+     "assignment": 8,
+     "internal_total": 32
+    },
+    "Compiler Design": {
+     "mid1": 23,
+     "mid2": 27,
+     "assignment": 10,
+     "internal_total": 35
+    },
+    "Computer Networks": {
+     "mid1": 25,
+     "mid2": 29,
+     "assignment": 8,
+     "internal_total": 35
+    },
+    "Software Engineering": {
+     "mid1": 23,
+     "mid2": 25,
+     "assignment": 8,
+     "internal_total": 32
+    }
+   },
+   "results": [
+    {
+     "semester": 1,
+     "sgpa": 7.93,
+     "backlogs": 0
+    },
+    {
+     "semester": 2,
+     "sgpa": 8.12,
+     "backlogs": 0
+    },
+    {
+     "semester": 3,
+     "sgpa": 8.22,
+     "backlogs": 0
+    },
+    {
+     "semester": 4,
+     "sgpa": 7.87,
+     "backlogs": 0
+    }
+   ],
+   "cgpa": 8.04,
+   "fee": {
+    "academic_year": "2026-27",
+    "items": [
+     {
+      "head": "Tuition fee",
+      "amount": 99800
+     },
+     {
+      "head": "Transport",
+      "amount": 18000
+     }
+    ],
+    "total": 117800,
+    "paid": 82500,
+    "due": 35300,
+    "due_date": "2027-01-10",
+    "payments": [
+     {
+      "date": "2026-07-08",
+      "amount": 49500,
+      "mode": "Card",
+      "receipt": "MRCET/26/00401"
+     },
+     {
+      "date": "2026-09-15",
+      "amount": 33000,
+      "mode": "Card",
+      "receipt": "MRCET/26/00402"
+     }
+    ],
+    "scholarship": null
+   },
+   "library": [
+    {
+     "title": "Pattern Recognition and ML",
+     "issued": "2026-11-20",
+     "due": "2026-12-20",
+     "fine": 0
+    }
+   ],
+   "parent": {
+    "id": "PMR23CSE004",
+    "name": "Mr./Mrs. Sri (parent)",
+    "relation": "Parent"
+   }
+  },
+  {
+   "roll_no": "MR23CSE061",
+   "name": "Rahul Varma",
+   "gender": "M",
+   "program": "B.Tech",
+   "branch": "CSE",
+   "section": "CSE-III-B",
+   "year": "III Year · Sem I",
+   "classroom": "Room A-305",
+   "regulation": "R22",
+   "stay": "Hostel",
+   "hometown": "Warangal",
+   "mentor": "F01",
+   "phone": "+91 9XXXX XXXXX",
+   "email": "mr23cse061@student.mrcet.example",
+   "attendance": {
+    "DBMS": {
+     "held": 40,
+     "attended": 30,
+     "percent": 75,
+     "faculty": "F01"
+    },
+    "Data Mining": {
+     "held": 46,
+     "attended": 37,
+     "percent": 80,
+     "faculty": "F01"
+    },
+    "Compiler Design": {
+     "held": 42,
+     "attended": 32,
+     "percent": 76,
+     "faculty": "F02"
+    },
+    "Computer Networks": {
+     "held": 44,
+     "attended": 37,
+     "percent": 84,
+     "faculty": "F02"
+    },
+    "Software Engineering": {
+     "held": 43,
+     "attended": 32,
+     "percent": 74,
+     "faculty": "F03"
+    }
+   },
+   "marks": {
+    "DBMS": {
+     "mid1": 22,
+     "mid2": 26,
+     "assignment": 9,
+     "internal_total": 33
+    },
+    "Data Mining": {
+     "mid1": 26,
+     "mid2": 24,
+     "assignment": 8,
+     "internal_total": 33
+    },
+    "Compiler Design": {
+     "mid1": 23,
+     "mid2": 26,
+     "assignment": 9,
+     "internal_total": 33
+    },
+    "Computer Networks": {
+     "mid1": 23,
+     "mid2": 24,
+     "assignment": 7,
+     "internal_total": 31
+    },
+    "Software Engineering": {
+     "mid1": 17,
+     "mid2": 23,
+     "assignment": 8,
+     "internal_total": 28
+    }
+   },
+   "results": [
+    {
+     "semester": 1,
+     "sgpa": 7.08,
+     "backlogs": 0
+    },
+    {
+     "semester": 2,
+     "sgpa": 7.68,
+     "backlogs": 0
+    },
+    {
+     "semester": 3,
+     "sgpa": 6.86,
+     "backlogs": 0
+    },
+    {
+     "semester": 4,
+     "sgpa": 7.84,
+     "backlogs": 0
+    }
+   ],
+   "cgpa": 7.37,
+   "fee": {
+    "academic_year": "2026-27",
+    "items": [
+     {
+      "head": "Tuition fee",
+      "amount": 99800
+     },
+     {
+      "head": "Hostel & mess",
+      "amount": 85000
+     }
+    ],
+    "total": 184800,
+    "paid": 184800,
+    "due": 0,
+    "due_date": "2027-01-10",
+    "payments": [
+     {
+      "date": "2026-07-08",
+      "amount": 110900,
+      "mode": "Net banking",
+      "receipt": "MRCET/26/06101"
+     },
+     {
+      "date": "2026-09-15",
+      "amount": 73900,
+      "mode": "Card",
+      "receipt": "MRCET/26/06102"
+     }
+    ],
+    "scholarship": null
+   },
+   "library": [
+    {
+     "title": "Data Mining: Concepts and Techniques",
+     "issued": "2026-11-20",
+     "due": "2026-12-20",
+     "fine": 0
+    }
+   ],
+   "parent": {
+    "id": "PMR23CSE061",
+    "name": "Mr./Mrs. Varma (parent)",
+    "relation": "Parent"
+   }
+  },
+  {
+   "roll_no": "MR23AIM014",
+   "name": "Sneha Patil",
+   "gender": "F",
+   "program": "B.Tech",
+   "branch": "CSE (AI&ML)",
+   "section": "AIML-III-A",
+   "year": "III Year · Sem I",
+   "classroom": "Room B-210",
+   "regulation": "R22",
+   "stay": "Day scholar",
+   "hometown": "Kukatpally",
+   "mentor": "F03",
+   "phone": "+91 9XXXX XXXXX",
+   "email": "mr23aim014@student.mrcet.example",
+   "attendance": {
+    "Machine Learning": {
+     "held": 40,
+     "attended": 37,
+     "percent": 92,
+     "faculty": "F03"
+    },
+    "Deep Learning": {
+     "held": 41,
+     "attended": 39,
+     "percent": 95,
+     "faculty": "F03"
+    },
+    "DBMS": {
+     "held": 40,
+     "attended": 40,
+     "percent": 100,
+     "faculty": "F01"
+    },
+    "Natural Language Processing": {
+     "held": 41,
+     "attended": 36,
+     "percent": 88,
+     "faculty": "F06"
+    },
+    "Computer Networks": {
+     "held": 41,
+     "attended": 39,
+     "percent": 95,
+     "faculty": "F02"
+    }
+   },
+   "marks": {
+    "Machine Learning": {
+     "mid1": 27,
+     "mid2": 26,
+     "assignment": 9,
+     "internal_total": 35
+    },
+    "Deep Learning": {
+     "mid1": 27,
+     "mid2": 26,
+     "assignment": 10,
+     "internal_total": 36
+    },
+    "DBMS": {
+     "mid1": 29,
+     "mid2": 30,
+     "assignment": 8,
+     "internal_total": 38
+    },
+    "Natural Language Processing": {
+     "mid1": 28,
+     "mid2": 30,
+     "assignment": 9,
+     "internal_total": 38
+    },
+    "Computer Networks": {
+     "mid1": 24,
+     "mid2": 30,
+     "assignment": 9,
+     "internal_total": 36
+    }
+   },
+   "results": [
+    {
+     "semester": 1,
+     "sgpa": 9.49,
+     "backlogs": 0
+    },
+    {
+     "semester": 2,
+     "sgpa": 9.01,
+     "backlogs": 0
+    },
+    {
+     "semester": 3,
+     "sgpa": 8.98,
+     "backlogs": 0
+    },
+    {
+     "semester": 4,
+     "sgpa": 9.46,
+     "backlogs": 0
+    }
+   ],
+   "cgpa": 9.23,
+   "fee": {
+    "academic_year": "2026-27",
+    "items": [
+     {
+      "head": "Tuition fee",
+      "amount": 99800
+     },
+     {
+      "head": "Transport",
+      "amount": 18000
+     }
+    ],
+    "total": 117800,
+    "paid": 82500,
+    "due": 35300,
+    "due_date": "2027-01-10",
+    "payments": [
+     {
+      "date": "2026-07-08",
+      "amount": 49500,
+      "mode": "Net banking",
+      "receipt": "MRCET/26/01401"
+     },
+     {
+      "date": "2026-09-15",
+      "amount": 33000,
+      "mode": "UPI",
+      "receipt": "MRCET/26/01402"
+     }
+    ],
+    "scholarship": null
+   },
+   "library": [
+    {
+     "title": "Computer Networks (Tanenbaum)",
+     "issued": "2026-11-20",
+     "due": "2026-12-20",
+     "fine": 0
+    }
+   ],
+   "parent": {
+    "id": "PMR23AIM014",
+    "name": "Mr./Mrs. Patil (parent)",
+    "relation": "Parent"
+   }
+  },
+  {
+   "roll_no": "MR23AIM027",
+   "name": "Mohammed Arif",
+   "gender": "M",
+   "program": "B.Tech",
+   "branch": "CSE (AI&ML)",
+   "section": "AIML-III-A",
+   "year": "III Year · Sem I",
+   "classroom": "Room B-210",
+   "regulation": "R22",
+   "stay": "Day scholar",
+   "hometown": "Alwal",
+   "mentor": "F03",
+   "phone": "+91 9XXXX XXXXX",
+   "email": "mr23aim027@student.mrcet.example",
+   "attendance": {
+    "Machine Learning": {
+     "held": 45,
+     "attended": 31,
+     "percent": 69,
+     "faculty": "F03"
+    },
+    "Deep Learning": {
+     "held": 43,
+     "attended": 31,
+     "percent": 72,
+     "faculty": "F03"
+    },
+    "DBMS": {
+     "held": 42,
+     "attended": 34,
+     "percent": 81,
+     "faculty": "F01"
+    },
+    "Natural Language Processing": {
+     "held": 45,
+     "attended": 34,
+     "percent": 76,
+     "faculty": "F06"
+    },
+    "Computer Networks": {
+     "held": 40,
+     "attended": 33,
+     "percent": 82,
+     "faculty": "F02"
+    }
+   },
+   "marks": {
+    "Machine Learning": {
+     "mid1": 21,
+     "mid2": 18,
+     "assignment": 8,
+     "internal_total": 28
+    },
+    "Deep Learning": {
+     "mid1": 21,
+     "mid2": 18,
+     "assignment": 7,
+     "internal_total": 27
+    },
+    "DBMS": {
+     "mid1": 16,
+     "mid2": 22,
+     "assignment": 10,
+     "internal_total": 29
+    },
+    "Natural Language Processing": {
+     "mid1": 19,
+     "mid2": 23,
+     "assignment": 5,
+     "internal_total": 26
+    },
+    "Computer Networks": {
+     "mid1": 21,
+     "mid2": 23,
+     "assignment": 8,
+     "internal_total": 30
+    }
+   },
+   "results": [
+    {
+     "semester": 1,
+     "sgpa": 6.71,
+     "backlogs": 0
+    },
+    {
+     "semester": 2,
+     "sgpa": 6.91,
+     "backlogs": 0
+    },
+    {
+     "semester": 3,
+     "sgpa": 7.53,
+     "backlogs": 0
+    },
+    {
+     "semester": 4,
+     "sgpa": 7.45,
+     "backlogs": 0
+    }
+   ],
+   "cgpa": 7.15,
+   "fee": {
+    "academic_year": "2026-27",
+    "items": [
+     {
+      "head": "Tuition fee",
+      "amount": 99800
+     },
+     {
+      "head": "Transport",
+      "amount": 18000
+     }
+    ],
+    "total": 117800,
+    "paid": 117800,
+    "due": 0,
+    "due_date": "2027-01-10",
+    "payments": [
+     {
+      "date": "2026-07-08",
+      "amount": 70700,
+      "mode": "Card",
+      "receipt": "MRCET/26/02701"
+     },
+     {
+      "date": "2026-09-15",
+      "amount": 47100,
+      "mode": "Card",
+      "receipt": "MRCET/26/02702"
+     }
+    ],
+    "scholarship": null
+   },
+   "library": [],
+   "parent": {
+    "id": "PMR23AIM027",
+    "name": "Mr./Mrs. Arif (parent)",
+    "relation": "Parent"
+   }
+  },
+  {
+   "roll_no": "MR23ECE033",
+   "name": "Harsha Vardhan",
+   "gender": "M",
+   "program": "B.Tech",
+   "branch": "ECE",
+   "section": "ECE-III-A",
+   "year": "III Year · Sem I",
+   "classroom": "Room C-108",
+   "regulation": "R22",
+   "stay": "Hostel",
+   "hometown": "Nalgonda",
+   "mentor": "F04",
+   "phone": "+91 9XXXX XXXXX",
+   "email": "mr23ece033@student.mrcet.example",
+   "attendance": {
+    "VLSI Design": {
+     "held": 42,
+     "attended": 26,
+     "percent": 62,
+     "faculty": "F04"
+    },
+    "Digital Signal Processing": {
+     "held": 39,
+     "attended": 28,
+     "percent": 72,
+     "faculty": "F04"
+    },
+    "Microprocessors": {
+     "held": 40,
+     "attended": 27,
+     "percent": 68,
+     "faculty": "F07"
+    },
+    "Antennas & Wave Propagation": {
+     "held": 39,
+     "attended": 26,
+     "percent": 67,
+     "faculty": "F07"
+    },
+    "Control Systems": {
+     "held": 44,
+     "attended": 34,
+     "percent": 77,
+     "faculty": "F04"
+    }
+   },
+   "marks": {
+    "VLSI Design": {
+     "mid1": 18,
+     "mid2": 23,
+     "assignment": 8,
+     "internal_total": 28
+    },
+    "Digital Signal Processing": {
+     "mid1": 19,
+     "mid2": 18,
+     "assignment": 5,
+     "internal_total": 23
+    },
+    "Microprocessors": {
+     "mid1": 19,
+     "mid2": 18,
+     "assignment": 8,
+     "internal_total": 26
+    },
+    "Antennas & Wave Propagation": {
+     "mid1": 22,
+     "mid2": 20,
+     "assignment": 7,
+     "internal_total": 28
+    },
+    "Control Systems": {
+     "mid1": 15,
+     "mid2": 19,
+     "assignment": 9,
+     "internal_total": 26
+    }
+   },
+   "results": [
+    {
+     "semester": 1,
+     "sgpa": 6.84,
+     "backlogs": 0
+    },
+    {
+     "semester": 2,
+     "sgpa": 6.69,
+     "backlogs": 0
+    },
+    {
+     "semester": 3,
+     "sgpa": 6.54,
+     "backlogs": 0
+    },
+    {
+     "semester": 4,
+     "sgpa": 6.74,
+     "backlogs": 0
+    }
+   ],
+   "cgpa": 6.7,
+   "fee": {
+    "academic_year": "2026-27",
+    "items": [
+     {
+      "head": "Tuition fee",
+      "amount": 99800
+     },
+     {
+      "head": "Hostel & mess",
+      "amount": 85000
+     }
+    ],
+    "total": 184800,
+    "paid": 101600,
+    "due": 83200,
+    "due_date": "2027-01-10",
+    "payments": [
+     {
+      "date": "2026-07-08",
+      "amount": 61000,
+      "mode": "Net banking",
+      "receipt": "MRCET/26/03301"
+     },
+     {
+      "date": "2026-09-15",
+      "amount": 40600,
+      "mode": "Net banking",
+      "receipt": "MRCET/26/03302"
+     }
+    ],
+    "scholarship": "Telangana ePASS applied"
+   },
+   "library": [
+    {
+     "title": "Digital Signal Processing (Proakis)",
+     "issued": "2026-11-20",
+     "due": "2026-12-20",
+     "fine": 0
+    }
+   ],
+   "parent": {
+    "id": "PMR23ECE033",
+    "name": "Mr./Mrs. Vardhan (parent)",
+    "relation": "Parent"
+   }
+  },
+  {
+   "roll_no": "MR25MTC005",
+   "name": "Lakshmi Prasanna",
+   "gender": "F",
+   "program": "M.Tech",
+   "branch": "CSE",
+   "section": "MTECH-CSE-I",
+   "year": "I Year · Sem I",
+   "classroom": "PG Block 2",
+   "regulation": "R24",
+   "stay": "Day scholar",
+   "hometown": "Miyapur",
+   "mentor": "F05",
+   "phone": "+91 9XXXX XXXXX",
+   "email": "mr25mtc005@student.mrcet.example",
+   "attendance": {
+    "Advanced Algorithms": {
+     "held": 38,
+     "attended": 36,
+     "percent": 95,
+     "faculty": "F05"
+    },
+    "Machine Learning": {
+     "held": 39,
+     "attended": 34,
+     "percent": 87,
+     "faculty": "F05"
+    },
+    "Cloud Computing": {
+     "held": 44,
+     "attended": 39,
+     "percent": 89,
+     "faculty": "F06"
+    },
+    "Research Methodology": {
+     "held": 38,
+     "attended": 34,
+     "percent": 89,
+     "faculty": "F05"
+    }
+   },
+   "marks": {
+    "Advanced Algorithms": {
+     "mid1": 25,
+     "mid2": 27,
+     "assignment": 10,
+     "internal_total": 36
+    },
+    "Machine Learning": {
+     "mid1": 21,
+     "mid2": 23,
+     "assignment": 7,
+     "internal_total": 29
+    },
+    "Cloud Computing": {
+     "mid1": 30,
+     "mid2": 30,
+     "assignment": 9,
+     "internal_total": 39
+    },
+    "Research Methodology": {
+     "mid1": 29,
+     "mid2": 25,
+     "assignment": 7,
+     "internal_total": 34
+    }
+   },
+   "results": [],
+   "cgpa": null,
+   "fee": {
+    "academic_year": "2026-27",
+    "items": [
+     {
+      "head": "Tuition fee",
+      "amount": 60000
+     },
+     {
+      "head": "Transport",
+      "amount": 18000
+     }
+    ],
+    "total": 78000,
+    "paid": 78000,
+    "due": 0,
+    "due_date": "2027-01-10",
+    "payments": [
+     {
+      "date": "2026-07-08",
+      "amount": 46800,
+      "mode": "Card",
+      "receipt": "MRCET/26/00501"
+     },
+     {
+      "date": "2026-09-15",
+      "amount": 31200,
+      "mode": "UPI",
+      "receipt": "MRCET/26/00502"
+     }
+    ],
+    "scholarship": null
+   },
+   "library": [
+    {
+     "title": "Computer Networks (Tanenbaum)",
+     "issued": "2026-11-20",
+     "due": "2026-12-20",
+     "fine": 0
+    }
+   ],
+   "parent": {
+    "id": "PMR25MTC005",
+    "name": "Mr./Mrs. Prasanna (parent)",
+    "relation": "Parent"
+   }
+  },
+  {
+   "roll_no": "MR25MTC011",
+   "name": "Venkatesh Goud",
+   "gender": "M",
+   "program": "M.Tech",
+   "branch": "CSE",
+   "section": "MTECH-CSE-I",
+   "year": "I Year · Sem I",
+   "classroom": "PG Block 2",
+   "regulation": "R24",
+   "stay": "Day scholar",
+   "hometown": "Dulapally",
+   "mentor": "F05",
+   "phone": "+91 9XXXX XXXXX",
+   "email": "mr25mtc011@student.mrcet.example",
+   "attendance": {
+    "Advanced Algorithms": {
+     "held": 41,
+     "attended": 31,
+     "percent": 76,
+     "faculty": "F05"
+    },
+    "Machine Learning": {
+     "held": 39,
+     "attended": 35,
+     "percent": 90,
+     "faculty": "F05"
+    },
+    "Cloud Computing": {
+     "held": 42,
+     "attended": 38,
+     "percent": 90,
+     "faculty": "F06"
+    },
+    "Research Methodology": {
+     "held": 41,
+     "attended": 35,
+     "percent": 85,
+     "faculty": "F05"
+    }
+   },
+   "marks": {
+    "Advanced Algorithms": {
+     "mid1": 22,
+     "mid2": 27,
+     "assignment": 9,
+     "internal_total": 33
+    },
+    "Machine Learning": {
+     "mid1": 25,
+     "mid2": 17,
+     "assignment": 6,
+     "internal_total": 27
+    },
+    "Cloud Computing": {
+     "mid1": 24,
+     "mid2": 22,
+     "assignment": 9,
+     "internal_total": 32
+    },
+    "Research Methodology": {
+     "mid1": 19,
+     "mid2": 24,
+     "assignment": 7,
+     "internal_total": 29
+    }
+   },
+   "results": [],
+   "cgpa": null,
+   "fee": {
+    "academic_year": "2026-27",
+    "items": [
+     {
+      "head": "Tuition fee",
+      "amount": 60000
+     },
+     {
+      "head": "Transport",
+      "amount": 18000
+     }
+    ],
+    "total": 78000,
+    "paid": 78000,
+    "due": 0,
+    "due_date": "2027-01-10",
+    "payments": [
+     {
+      "date": "2026-07-08",
+      "amount": 46800,
+      "mode": "Card",
+      "receipt": "MRCET/26/01101"
+     },
+     {
+      "date": "2026-09-15",
+      "amount": 31200,
+      "mode": "Net banking",
+      "receipt": "MRCET/26/01102"
+     }
+    ],
+    "scholarship": null
+   },
+   "library": [
+    {
+     "title": "Data Mining: Concepts and Techniques",
+     "issued": "2026-11-20",
+     "due": "2026-12-20",
+     "fine": 0
+    }
+   ],
+   "parent": {
+    "id": "PMR25MTC011",
+    "name": "Mr./Mrs. Goud (parent)",
+    "relation": "Parent"
+   }
+  }
+ ],
+ "users": [
+  {
+   "username": "MR23CSE001",
+   "password": "035780be73ab711a655b92209ad39a0882f49f554ca8fba5b9be1b32f51578c0",
+   "role": "student",
+   "name": "Anjali Reddy",
+   "roll_no": "MR23CSE001"
+  },
+  {
+   "username": "PMR23CSE001",
+   "password": "e04b0787ac592ec9370b4a10defbb4a26ae4a86bdad69f3294709136f708e5fa",
+   "role": "parent",
+   "name": "Mr./Mrs. Reddy (parent)",
+   "roll_no": "MR23CSE001"
+  },
+  {
+   "username": "MR23CSE002",
+   "password": "035780be73ab711a655b92209ad39a0882f49f554ca8fba5b9be1b32f51578c0",
+   "role": "student",
+   "name": "Kiran Kumar",
+   "roll_no": "MR23CSE002"
+  },
+  {
+   "username": "PMR23CSE002",
+   "password": "e04b0787ac592ec9370b4a10defbb4a26ae4a86bdad69f3294709136f708e5fa",
+   "role": "parent",
+   "name": "Mr./Mrs. Kumar (parent)",
+   "roll_no": "MR23CSE002"
+  },
+  {
+   "username": "MR23CSE003",
+   "password": "035780be73ab711a655b92209ad39a0882f49f554ca8fba5b9be1b32f51578c0",
+   "role": "student",
+   "name": "Sai Teja",
+   "roll_no": "MR23CSE003"
+  },
+  {
+   "username": "PMR23CSE003",
+   "password": "e04b0787ac592ec9370b4a10defbb4a26ae4a86bdad69f3294709136f708e5fa",
+   "role": "parent",
+   "name": "Mr./Mrs. Teja (parent)",
+   "roll_no": "MR23CSE003"
+  },
+  {
+   "username": "MR23CSE004",
+   "password": "035780be73ab711a655b92209ad39a0882f49f554ca8fba5b9be1b32f51578c0",
+   "role": "student",
+   "name": "Divya Sri",
+   "roll_no": "MR23CSE004"
+  },
+  {
+   "username": "PMR23CSE004",
+   "password": "e04b0787ac592ec9370b4a10defbb4a26ae4a86bdad69f3294709136f708e5fa",
+   "role": "parent",
+   "name": "Mr./Mrs. Sri (parent)",
+   "roll_no": "MR23CSE004"
+  },
+  {
+   "username": "MR23CSE061",
+   "password": "035780be73ab711a655b92209ad39a0882f49f554ca8fba5b9be1b32f51578c0",
+   "role": "student",
+   "name": "Rahul Varma",
+   "roll_no": "MR23CSE061"
+  },
+  {
+   "username": "PMR23CSE061",
+   "password": "e04b0787ac592ec9370b4a10defbb4a26ae4a86bdad69f3294709136f708e5fa",
+   "role": "parent",
+   "name": "Mr./Mrs. Varma (parent)",
+   "roll_no": "MR23CSE061"
+  },
+  {
+   "username": "MR23AIM014",
+   "password": "035780be73ab711a655b92209ad39a0882f49f554ca8fba5b9be1b32f51578c0",
+   "role": "student",
+   "name": "Sneha Patil",
+   "roll_no": "MR23AIM014"
+  },
+  {
+   "username": "PMR23AIM014",
+   "password": "e04b0787ac592ec9370b4a10defbb4a26ae4a86bdad69f3294709136f708e5fa",
+   "role": "parent",
+   "name": "Mr./Mrs. Patil (parent)",
+   "roll_no": "MR23AIM014"
+  },
+  {
+   "username": "MR23AIM027",
+   "password": "035780be73ab711a655b92209ad39a0882f49f554ca8fba5b9be1b32f51578c0",
+   "role": "student",
+   "name": "Mohammed Arif",
+   "roll_no": "MR23AIM027"
+  },
+  {
+   "username": "PMR23AIM027",
+   "password": "e04b0787ac592ec9370b4a10defbb4a26ae4a86bdad69f3294709136f708e5fa",
+   "role": "parent",
+   "name": "Mr./Mrs. Arif (parent)",
+   "roll_no": "MR23AIM027"
+  },
+  {
+   "username": "MR23ECE033",
+   "password": "035780be73ab711a655b92209ad39a0882f49f554ca8fba5b9be1b32f51578c0",
+   "role": "student",
+   "name": "Harsha Vardhan",
+   "roll_no": "MR23ECE033"
+  },
+  {
+   "username": "PMR23ECE033",
+   "password": "e04b0787ac592ec9370b4a10defbb4a26ae4a86bdad69f3294709136f708e5fa",
+   "role": "parent",
+   "name": "Mr./Mrs. Vardhan (parent)",
+   "roll_no": "MR23ECE033"
+  },
+  {
+   "username": "MR25MTC005",
+   "password": "035780be73ab711a655b92209ad39a0882f49f554ca8fba5b9be1b32f51578c0",
+   "role": "student",
+   "name": "Lakshmi Prasanna",
+   "roll_no": "MR25MTC005"
+  },
+  {
+   "username": "PMR25MTC005",
+   "password": "e04b0787ac592ec9370b4a10defbb4a26ae4a86bdad69f3294709136f708e5fa",
+   "role": "parent",
+   "name": "Mr./Mrs. Prasanna (parent)",
+   "roll_no": "MR25MTC005"
+  },
+  {
+   "username": "MR25MTC011",
+   "password": "035780be73ab711a655b92209ad39a0882f49f554ca8fba5b9be1b32f51578c0",
+   "role": "student",
+   "name": "Venkatesh Goud",
+   "roll_no": "MR25MTC011"
+  },
+  {
+   "username": "PMR25MTC011",
+   "password": "e04b0787ac592ec9370b4a10defbb4a26ae4a86bdad69f3294709136f708e5fa",
+   "role": "parent",
+   "name": "Mr./Mrs. Goud (parent)",
+   "roll_no": "MR25MTC011"
+  },
+  {
+   "username": "F01",
+   "password": "1f5ee8d58df49acb2322044d0ac71367dc3e204ba76858d83b9559ba1460ad96",
+   "role": "faculty",
+   "name": "Dr. K. Srinivas",
+   "faculty_id": "F01",
+   "sections": [
+    "AIML-III-A",
+    "CSE-III-A",
+    "CSE-III-B"
+   ]
+  },
+  {
+   "username": "F02",
+   "password": "1f5ee8d58df49acb2322044d0ac71367dc3e204ba76858d83b9559ba1460ad96",
+   "role": "faculty",
+   "name": "Mrs. P. Lavanya",
+   "faculty_id": "F02",
+   "sections": [
+    "AIML-III-A",
+    "CSE-III-A",
+    "CSE-III-B"
+   ]
+  },
+  {
+   "username": "F03",
+   "password": "1f5ee8d58df49acb2322044d0ac71367dc3e204ba76858d83b9559ba1460ad96",
+   "role": "faculty",
+   "name": "Mr. R. Vamshi Krishna",
+   "faculty_id": "F03",
+   "sections": [
+    "AIML-III-A",
+    "CSE-III-A",
+    "CSE-III-B"
+   ]
+  },
+  {
+   "username": "F04",
+   "password": "1f5ee8d58df49acb2322044d0ac71367dc3e204ba76858d83b9559ba1460ad96",
+   "role": "faculty",
+   "name": "Dr. S. Anitha",
+   "faculty_id": "F04",
+   "sections": [
+    "ECE-III-A"
+   ]
+  },
+  {
+   "username": "F05",
+   "password": "1f5ee8d58df49acb2322044d0ac71367dc3e204ba76858d83b9559ba1460ad96",
+   "role": "faculty",
+   "name": "Dr. M. Ravi Kumar",
+   "faculty_id": "F05",
+   "sections": [
+    "MTECH-CSE-I"
+   ]
+  },
+  {
+   "username": "F06",
+   "password": "1f5ee8d58df49acb2322044d0ac71367dc3e204ba76858d83b9559ba1460ad96",
+   "role": "faculty",
+   "name": "Ms. T. Harika",
+   "faculty_id": "F06",
+   "sections": [
+    "AIML-III-A",
+    "MTECH-CSE-I"
+   ]
+  },
+  {
+   "username": "F07",
+   "password": "1f5ee8d58df49acb2322044d0ac71367dc3e204ba76858d83b9559ba1460ad96",
+   "role": "faculty",
+   "name": "Mr. B. Naveen",
+   "faculty_id": "F07",
+   "sections": [
+    "ECE-III-A"
+   ]
+  },
+  {
+   "username": "hod.cse",
+   "password": "569a00288811f6d8503daf17da5f8d5ae77ae5f240c89ef6b8e2aa4fbccce9ab",
+   "role": "hod",
+   "name": "HOD – CSE (demo login)",
+   "dept": "CSE"
+  },
+  {
+   "username": "hod.ece",
+   "password": "569a00288811f6d8503daf17da5f8d5ae77ae5f240c89ef6b8e2aa4fbccce9ab",
+   "role": "hod",
+   "name": "HOD – ECE (demo login)",
+   "dept": "ECE"
+  },
+  {
+   "username": "principal",
+   "password": "acf39bc2e44ecbbdf02e1822b793ae9613f7a922723fd765bc486e28ab10e4b5",
+   "role": "principal",
+   "name": "Principal (demo login)"
+  },
+  {
+   "username": "admin",
+   "password": "7676aaafb027c825bd9abab78b234070e702752f625b752e55e55b48e607e358",
+   "role": "admin",
+   "name": "Admin office (demo login)"
+  }
+ ],
+ "circulars": [
+  {
+   "no": "MRCET/EXAM/2026/112",
+   "date": "2026-12-05",
+   "title": "Mid-II examinations (B.Tech III year) from 22 Dec 2026",
+   "for": "students",
+   "category": "Exams"
+  },
+  {
+   "no": "MRCET/ACAD/2026/098",
+   "date": "2026-12-03",
+   "title": "Last date for attendance condonation requests: 18 Dec 2026",
+   "for": "students",
+   "category": "Academics"
+  },
+  {
+   "no": "MRCET/TPO/2026/045",
+   "date": "2026-12-01",
+   "title": "CRT Phase II for 2028 batch starts 15 Dec 2026",
+   "for": "students",
+   "category": "Placements"
+  },
+  {
+   "no": "MRCET/ACCT/2026/031",
+   "date": "2026-11-28",
+   "title": "Second instalment of fee due by 10 Jan 2027",
+   "for": "all",
+   "category": "Fees"
+  },
+  {
+   "no": "MRCET/ADMIN/2026/077",
+   "date": "2026-11-25",
+   "title": "Sankranti holidays: 12-16 Jan 2027",
+   "for": "all",
+   "category": "Holidays"
+  },
+  {
+   "no": "MRCET/IIC/2026/019",
+   "date": "2026-11-20",
+   "title": "Smart India Hackathon internal round on 19 Dec 2026",
+   "for": "students",
+   "category": "Events"
+  }
+ ],
+ "exam_schedule": [
+  {
+   "date": "2026-12-22",
+   "session": "FN 10:00-11:30",
+   "subject": "DBMS / VLSI Design / Advanced Algorithms"
+  },
+  {
+   "date": "2026-12-23",
+   "session": "FN 10:00-11:30",
+   "subject": "Data Mining / DSP / Machine Learning"
+  },
+  {
+   "date": "2026-12-24",
+   "session": "FN 10:00-11:30",
+   "subject": "Compiler Design / Microprocessors / Cloud Computing"
+  },
+  {
+   "date": "2026-12-26",
+   "session": "FN 10:00-11:30",
+   "subject": "Computer Networks / Antennas / Research Methodology"
+  },
+  {
+   "date": "2026-12-27",
+   "session": "FN 10:00-11:30",
+   "subject": "Software Engineering / NLP / Control Systems"
+  }
+ ],
+ "events": [
+  {
+   "date": "2026-12-19",
+   "title": "Smart India Hackathon – internal round",
+   "venue": "Seminar Hall 1"
+  },
+  {
+   "date": "2027-01-08",
+   "title": "Tech fest (Espirito) – CSE association",
+   "venue": "Main Auditorium"
+  },
+  {
+   "date": "2027-02-14",
+   "title": "Annual sports meet",
+   "venue": "College grounds"
+  }
+ ],
+ "placements_summary": {
+  "_note": "Sample figures for the demo, not official MRCET statistics.",
+  "batch": "2026",
+  "by_dept": {
+   "CSE": {
+    "eligible": 410,
+    "placed": 302
+   },
+   "CSE (AI&ML)": {
+    "eligible": 290,
+    "placed": 214
+   },
+   "CSE (DS)": {
+    "eligible": 230,
+    "placed": 160
+   },
+   "ECE": {
+    "eligible": 285,
+    "placed": 171
+   },
+   "MBA": {
+    "eligible": 220,
+    "placed": 118
+   }
+  },
+  "top_recruiters": [
+   "Amazon",
+   "Deloitte",
+   "Cognizant",
+   "TCS",
+   "Capgemini",
+   "Tech Mahindra",
+   "HCL",
+   "Virtusa",
+   "GlobalLogic",
+   "UST Global"
+  ]
+ },
+ "complaints": [
+  {
+   "id": "GRV-1021",
+   "date": "2026-12-04",
+   "type": "Transport",
+   "text": "Bus route 7 is late most mornings",
+   "status": "Open"
+  },
+  {
+   "id": "GRV-1017",
+   "date": "2026-11-29",
+   "type": "Hostel",
+   "text": "Wi-Fi slow in boys hostel block B",
+   "status": "In progress"
+  },
+  {
+   "id": "GRV-1009",
+   "date": "2026-11-21",
+   "type": "Academics",
+   "text": "Request extra lab hours before Mid-II",
+   "status": "Resolved"
+  }
+ ]
+}
