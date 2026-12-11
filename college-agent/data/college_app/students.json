@@ -1,0 +1,25 @@
+{
+  "_note": "SAMPLE DATA for the demo. Replace this file with calls to the real college app API (see agent/college_app.py).",
+  "students": [
+    {"roll_no": "DEMO-CSE-001", "name": "Anjali Reddy", "section": "CSE-3A",
+     "attendance": {"DBMS": 82, "Data Mining": 88, "Compiler Design": 79, "Computer Networks": 91},
+     "fee_due": 0, "fee_due_date": "-",
+     "results": {"DBMS": "A", "Operating Systems": "A+", "Java": "B+"}},
+    {"roll_no": "DEMO-CSE-002", "name": "Kiran Kumar", "section": "CSE-3A",
+     "attendance": {"DBMS": 70, "Data Mining": 76, "Compiler Design": 68, "Computer Networks": 80},
+     "fee_due": 25000, "fee_due_date": "[date]",
+     "results": {"DBMS": "B", "Operating Systems": "B+", "Java": "C"}},
+    {"roll_no": "DEMO-CSE-003", "name": "Sai Teja", "section": "CSE-3A",
+     "attendance": {"DBMS": 61, "Data Mining": 72, "Compiler Design": 74, "Computer Networks": 77},
+     "fee_due": 0, "fee_due_date": "-",
+     "results": {"DBMS": "C", "Operating Systems": "B", "Java": "B"}},
+    {"roll_no": "DEMO-CSE-101", "name": "Meghana Rao", "section": "CSE-3B",
+     "attendance": {"DBMS": 90, "Data Mining": 85, "Compiler Design": 88, "Computer Networks": 92},
+     "fee_due": 0, "fee_due_date": "-",
+     "results": {"DBMS": "A+", "Operating Systems": "A", "Java": "A"}}
+  ],
+  "circulars": [
+    {"no": "Circular 45/2026", "date": "[date]", "title": "Semester exam timetable published"},
+    {"no": "Circular 46/2026", "date": "[date]", "title": "Last date for condonation applications"}
+  ]
+}
